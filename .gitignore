@@ -1,0 +1,13 @@
+# Служебные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Временные файлы и логи
+*.log
+*.tmp
+node_modules/
